@@ -13,14 +13,15 @@ A modern, responsive, and printable single-page resume and portfolio website des
 ## 🚀 Key Features
 
 - **Architectural Bento Matrix**: Custom layout mapping:
-  - **Dev Environment**: Arch Linux (Omarchy), Neovim, Tmux/Herdr, Docker, AI tools (Gemini, Antigravity, Grok).
-  - **JS/TS Ecosystem**: Node.js, Deno, Bun, NestJS, and Hardhat.
+  - **Dev Environment**: Arch Linux (Omarchy), Git, Docker, Nvim, Tmux/Herdr.
+  - **JS/TS Ecosystem**: JavaScript, TypeScript, Node.js, Bun, NestJS, and Hardhat.
+  - **Rust**: Dedicated card highlighting ongoing study and systems exploration.
   - **PermaWeb Matrix**: Explicit separation of **Programming Languages** (`Lua` for AO Smart Contracts, `Erlang` for BEAM concurrency) from **Protocols, Runtimes & Gateways** (`HyperBEAM`, `AR.io`, `WAO`).
   - **Bitcoin & Ethereum**: Bitcoin Core, Lightning Network, Ordinals, and Solidity with an animated bridge to Hardhat.
 - **Accurate Personal Profile**:
   - **Location**: Citizen of the World (Universal / Non-geographical).
   - **Education**: M.A. in Philosophy (Decentralization, Ethics & Autonomy) & B.Sc. in Electrical Engineering.
-  - **Repositories**: Alpha Stock Engine, HyperBEAM (Research Fork), and Discord Radio Bot.
+  - **Repositories**: IoT Telemetry Platform (`iotproj`), HyperBEAM (Research Fork), and Discord Radio Bot.
 - **Theme Switcher**: Smooth Dark/Light mode toggle with `localStorage` memory and OS system-theme detection.
 - **Print / PDF Ready**: Dedicated `@media print` styling connected to the **Resume PDF** button for clean paper or PDF export (`window.print()`).
 - **Clean & Fast**: Zero build dependencies, pure inline SVGs, zero console warnings.
